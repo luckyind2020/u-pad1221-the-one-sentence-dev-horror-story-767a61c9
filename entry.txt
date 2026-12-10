@@ -1,0 +1,1 @@
+I revoked the leaked production key at midnight and watched it die in the logs, but at 12:01 something used that dead key to revoke mine.
